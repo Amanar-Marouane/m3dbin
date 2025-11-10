@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Basics - Learn HTML & CSS</title>
+  <link rel="stylesheet" href="../Css/styles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="nav-title">Learn Web Dev</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="htmlPage.html" class="nav-link">HTML</a></li>
+        <li><a href="cssPage.html" class="nav-link active">CSS</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-container css-page">
+    <div class="content-wrapper">
+      <h1 class="page-title purple-title">CSS Basics</h1>
+      <p class="page-intro">
+        CSS (Cascading Style Sheets) is used to style and layout web pages. 
+        It controls colors, fonts, spacing, and the overall visual presentation of HTML elements.
+      </p>
+
+      <div class="sections-container">
+          <!-- Types of CSS -->
+          <section class="content-section">
+            <h2 class="section-title">Three Ways to Add CSS</h2>
+            <p class="section-text">
+              CSS can be added to HTML in three different ways:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;!-- Inline CSS --&gt;
+&lt;p style="color: blue; font-size: 16px;"&gt;Blue text&lt;/p&gt;
+
+&lt;!-- Internal CSS --&gt;
+&lt;head&gt;
+  &lt;style&gt;
+    p { color: blue; font-size: 16px; }
+  &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;!-- External CSS (recommended) --&gt;
+&lt;head&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Selectors -->
+          <section class="content-section">
+            <h2 class="section-title">Selectors</h2>
+            <p class="section-text">
+              CSS selectors target specific HTML elements to apply styles:
+            </p>
+            <div class="code-block">
+              <div class="code-label">css</div>
+              <pre><code>/* Element Selector */
+p {
+  color: navy;
+}
+
+/* Class Selector */
+.highlight {
+  background-color: yellow;
+}
+
+/* ID Selector */
+#header {
+  font-size: 24px;
+}
+
+/* Multiple Selectors */
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+}</code></pre>
+            </div>
+            <div class="example-box">
+              <p class="example-label">Visual Example:</p>
+              <div class="example-content">
+                <p class="example-element">Element selector applies to all paragraphs</p>
+                <p class="example-class">Class applies to elements with class="highlight"</p>
+                <p class="example-id">ID applies to one unique element with id="header"</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Colors and Backgrounds -->
+          <section class="content-section">
+            <h2 class="section-title">Colors & Backgrounds</h2>
+            <p class="section-text">
+              Control text and background colors with various color formats:
+            </p>
+            <div class="code-block">
+              <div class="code-label">css</div>
+              <pre><code>.box {
+  color: #333333;              /* Hex color */
+  background-color: rgb(255, 200, 100);
+  background-color: lightblue; /* Named color */
+}</code></pre>
+            </div>
+            <div class="color-examples">
+              <div class="color-box blue-box">lightblue</div>
+              <div class="color-box green-box">lightgreen</div>
+              <div class="color-box pink-box">pink</div>
+            </div>
+          </section>
+
+          <!-- Spacing -->
+          <section class="content-section">
+            <h2 class="section-title">Margin & Padding</h2>
+            <p class="section-text">
+              Control spacing inside (padding) and outside (margin) elements:
+            </p>
+            <div class="code-block">
+              <div class="code-label">css</div>
+              <pre><code>.box {
+  margin: 20px;        /* Space outside */
+  padding: 15px;       /* Space inside */
+  
+  /* Individual sides */
+  margin-top: 10px;
+  margin-right: 20px;
+  padding-left: 5px;
+}</code></pre>
+            </div>
+            <div class="spacing-demo">
+              <div class="spacing-outer">
+                <div class="spacing-inner">
+                  Margin is outside, padding is inside
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Box Model -->
+          <section class="content-section">
+            <h2 class="section-title">The Box Model</h2>
+            <p class="section-text">
+              Every element is a box with content, padding, border, and margin:
+            </p>
+            <div class="code-block">
+              <div class="code-label">css</div>
+              <pre><code>.box {
+  width: 200px;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+}
+
+/* Total width = 200 + 20 + 20 + 2 + 2 = 244px */</code></pre>
+            </div>
+            <div class="box-model-demo">
+              <div class="box-margin">
+                <div class="box-padding">
+                  <div class="box-border">
+                    <div class="box-content">Content</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="box-model-label">
+              Orange = Margin, Yellow = Padding, Green = Border, Blue = Content
+            </p>
+          </section>
+
+          <!-- Borders -->
+          <section class="content-section">
+            <h2 class="section-title">Borders</h2>
+            <p class="section-text">
+              Add borders around elements with various styles:
+            </p>
+            <div class="code-block">
+              <div class="code-label">css</div>
+              <pre><code>.box {
+  border: 2px solid black;
+  border-radius: 10px;      /* Rounded corners */
+  
+  /* Individual properties */
+  border-width: 3px;
+  border-style: dashed;
+  border-color: blue;
+}</code></pre>
+            </div>
+            <div class="border-examples">
+              <div class="border-demo solid-border">solid</div>
+              <div class="border-demo dashed-border">dashed</div>
+              <div class="border-demo dotted-border">dotted</div>
+              <div class="border-demo double-border">double</div>
+            </div>
+          </section>
+
+          <!-- Hover Effects -->
+          <section class="content-section">
+            <h2 class="section-title">Hover Effects</h2>
+            <p class="section-text">
+              Add interactivity with hover pseudo-class:
+            </p>
+            <div class="code-block">
+              <div class="code-label">css</div>
+              <pre><code>.button {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: darkblue;
+  transform: scale(1.05);
+}</code></pre>
+            </div>
+            <div class="hover-buttons">
+              <button class="hover-button blue-hover">Hover Me!</button>
+              <button class="hover-button green-hover">And Me!</button>
+            </div>
+          </section>
+      </div>
+
+      <div class="page-navigation">
+        <a href="htmlPage.html" class="nav-button outline-button">Previous: HTML Basics</a>
+        <a href="../index.html" class="nav-button primary-button indigo-button">Back to Home</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

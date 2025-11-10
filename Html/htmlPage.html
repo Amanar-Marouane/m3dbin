@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Basics - Learn HTML & CSS</title>
+  <link rel="stylesheet" href="../Css/styles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="nav-title">Learn Web Dev</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="htmlPage.html" class="nav-link active">HTML</a></li>
+        <li><a href="cssPage.html" class="nav-link">CSS</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-container html-page">
+    <div class="content-wrapper">
+      <h1 class="page-title orange-title">HTML Basics</h1>
+      <p class="page-intro">
+        HTML (HyperText Markup Language) is the standard markup language for creating web pages. 
+        It describes the structure of a web page using elements and tags.
+      </p>
+
+      <div class="sections-container">
+          <!-- Document Structure -->
+          <section class="content-section">
+            <h2 class="section-title">Document Structure</h2>
+            <p class="section-text">
+              Every HTML document has a basic structure with essential elements:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Welcome!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Headings -->
+          <section class="content-section">
+            <h2 class="section-title">Headings</h2>
+            <p class="section-text">
+              HTML offers six levels of headings, from h1 (most important) to h6 (least important):
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;h1&gt;Main Heading&lt;/h1&gt;
+&lt;h2&gt;Subheading&lt;/h2&gt;
+&lt;h3&gt;Section Title&lt;/h3&gt;
+&lt;h4&gt;Subsection&lt;/h4&gt;
+&lt;h5&gt;Minor Heading&lt;/h5&gt;
+&lt;h6&gt;Smallest Heading&lt;/h6&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Paragraphs -->
+          <section class="content-section">
+            <h2 class="section-title">Paragraphs</h2>
+            <p class="section-text">
+              Use the &lt;p&gt; tag to create paragraphs of text:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;p&gt;This is a paragraph of text.&lt;/p&gt;
+&lt;p&gt;This is another paragraph with more content.&lt;/p&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Links -->
+          <section class="content-section">
+            <h2 class="section-title">Links</h2>
+            <p class="section-text">
+              Create hyperlinks using the &lt;a&gt; tag with an href attribute:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;a href="https://www.example.com"&gt;Visit Example&lt;/a&gt;
+&lt;a href="about.html"&gt;About Page&lt;/a&gt;
+&lt;a href="#section1"&gt;Jump to Section 1&lt;/a&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Lists -->
+          <section class="content-section">
+            <h2 class="section-title">Lists</h2>
+            <p class="section-text">
+              Create ordered (numbered) and unordered (bulleted) lists:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+  &lt;li&gt;First item&lt;/li&gt;
+  &lt;li&gt;Second item&lt;/li&gt;
+  &lt;li&gt;Third item&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol&gt;
+  &lt;li&gt;Step one&lt;/li&gt;
+  &lt;li&gt;Step two&lt;/li&gt;
+  &lt;li&gt;Step three&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Images -->
+          <section class="content-section">
+            <h2 class="section-title">Images</h2>
+            <p class="section-text">
+              Add images using the &lt;img&gt; tag with src and alt attributes:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;img src="photo.jpg" alt="A beautiful sunset"&gt;
+&lt;img src="logo.png" alt="Company logo" width="200"&gt;</code></pre>
+            </div>
+          </section>
+
+          <!-- Forms -->
+          <section class="content-section">
+            <h2 class="section-title">Forms</h2>
+            <p class="section-text">
+              Collect user input with forms and input elements:
+            </p>
+            <div class="code-block">
+              <div class="code-label">html</div>
+              <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  
+  &lt;label for="email"&gt;Email:&lt;/label&gt;
+  &lt;input type="email" id="email" name="email"&gt;
+  
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            </div>
+          </section>
+      </div>
+
+      <div class="page-navigation">
+        <a href="../index.html" class="nav-button outline-button">Back to Home</a>
+        <a href="cssPage.html" class="nav-button primary-button purple-button">Next: Learn CSS</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
